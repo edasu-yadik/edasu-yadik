@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Edasu 👋
 
-<!--
-**edasu-yadik/edasu-yadik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Systems student at Riga Technical University.
 
-Here are some ideas to get you started:
+## About Me
+- Interested in Frontend Development
+- Learning Mobile App Development
+- Interested in Artificial Intelligence
+- Building interactive web experiences
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies
+- HTML
+- CSS
+- JavaScript
+- Python
+- SQL
+- React Native
+- OpenCV
+
+## Featured Project
+
+### 💗 Mothers Day Letter
+Interactive animated Mother's Day website built with HTML, CSS and JavaScript.
+
+🔗 Live Demo:
+https://edasu-yadik.github.io/mothers-day-letter/
+
+## Currently Learning
+- Mobile Development
+- UI/UX Design
+- Frontend Animation Systems
+
