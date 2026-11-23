@@ -1,30 +1,48 @@
 # Hi, I'm Edasu 👋
 
-Computer Systems student at Riga Technical University.
+🎓 **Computer Systems Student | Riga Technical University**
 
-## About Me
-- Interested in Frontend Development
-- Learning Mobile App Development
-- Interested in Artificial Intelligence
-- Building interactive web experiences
+I'm a third-year Computer Systems student interested in **Software Development, Data Analytics, Artificial Intelligence, and Business Technology**.
 
-## Technologies
-- HTML
-- CSS
-- JavaScript
-- Python
-- SQL
-- React Native
-- OpenCV
+I enjoy building practical applications, solving real-world problems, and exploring how technology can improve everyday processes.
 
-## Featured Project
+### 💻 Technical Skills
 
+**Programming & Databases**
+- Python · JavaScript · SQL
+- HTML · CSS
 
+**Development**
+- React · React Native
+- Node.js · Git · GitHub
 
+**Currently Learning**
+- Python for Data Analysis
+- SQL & Database Management
+- Software Engineering & Testing
+- Applied AI & Automation
 
+### 🚀 Projects
 
-## Currently Learning
-- Mobile Development
-- UI/UX Design
-- Frontend Animation Systems
+**AI Division Game**
 
+A Python-based university project with separate game logic, AI, and interface modules.
+
+[View Repository](https://github.com/edasu-yadik/AI-Division-Game)
+
+*More project documentation and case studies coming soon.*
+
+### 🎯 Career Interests
+
+I'm interested in internship and junior opportunities in:
+
+- Software Development
+- Data Analytics & Business Intelligence
+- AI-related Technologies
+- Technical Business & Product Roles
+
+### 📫 Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/edasu-yadik/)
+
+*Always learning, building, and improving.*
