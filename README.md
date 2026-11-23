@@ -19,8 +19,7 @@ Computer Systems student at Riga Technical University.
 
 ## Featured Project
 
-### 💗 Mothers Day Letter
-Interactive animated Mother's Day website built with HTML, CSS and JavaScript.
+
 
 🔗 Live Demo:
 https://edasu-yadik.github.io/mothers-day-letter/
