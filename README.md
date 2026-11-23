@@ -21,8 +21,7 @@ Computer Systems student at Riga Technical University.
 
 
 
-🔗 Live Demo:
-https://edasu-yadik.github.io/mothers-day-letter/
+
 
 ## Currently Learning
 - Mobile Development
