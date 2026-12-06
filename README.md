@@ -24,6 +24,12 @@ I enjoy building practical applications, solving real-world problems, and explor
 
 ### 🚀 Projects
 
+**🐱 MeWGic – Mobile Puzzle Game (Unity · Android & iOS)**
+
+A wizard-cat potion-sorting puzzle game in closed testing on Google Play. I lead the concept, feature planning, UI/UX direction, gameplay testing and bug finding, and build features with AI-assisted development tools.
+
+[View Showcase](https://github.com/edasu-yadik/mewgic-showcase)
+
 **AI Division Game**
 
 A Python-based university project with separate game logic, AI, and interface modules.
